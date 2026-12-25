@@ -17,6 +17,19 @@ EcoLens provides a centralised dashboard that transforms restaurant resource-con
 
 By combining data analysis, anomaly detection, forecasting and rule-based recommendations, EcoLens helps restaurant operators better understand their resource usage.
 
+
+## 📸 Application Preview
+
+### Dashboard Overview
+![EcoLens Dashboard](screenshots/overview.png)
+
+### Resource Forecasting
+![EcoLens Forecasting](screenshots/forecasting.png)
+
+### Anomaly Detection
+![EcoLens Anomaly Detection](screenshots/anomalies.png)
+
+
 ## ✨ Key Features
 
 - **Resource Analytics:** Monitor electricity, water and generator fuel consumption over time.
